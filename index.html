@@ -1,316 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saravana Balaji P | Unity Game Developer Portfolio</title>
-    
-    <!-- SEO Metadata -->
-    <meta name="description" content="Portfolio of Saravana Balaji P, a professional Unity Game Developer at Parody Studios. Specializing in mobile game development, C#, and AI-assisted workflows.">
-    <meta name="keywords" content="Unity Game Developer, Saravana Balaji P, Mobile Games, C#, Game Development Portfolio, AI workflows, Blocklings Adventure, Neon Planks">
-    <meta name="author" content="Saravana Balaji P">
-    <link rel="canonical" href="https://sarogamedev.github.io/">
-    <link rel="icon" type="image/png" href="assets/logo.png">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sarogamedev.github.io/">
-    <meta property="og:title" content="Saravana Balaji P | Unity Game Developer">
-    <meta property="og:description" content="Explore the portfolio of Saravana Balaji P, featuring mobile game hits and advanced Unity workflows.">
-    <meta property="og:image" content="assets/logo.png">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://sarogamedev.github.io/">
-    <meta property="twitter:title" content="Saravana Balaji P | Unity Game Developer">
-    <meta property="twitter:description" content="Explore the portfolio of Saravana Balaji P, featuring mobile game hits and advanced Unity workflows.">
-    <meta property="twitter:image" content="assets/logo.png">
-
-    <!-- Fonts & CSS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saro | I make things work</title>
+<meta name="description" content="The personal site of Saravana Balaji P (Saro), from Pune, India: No Soul Media, Echoes of Solstice, mobile games, CyberDeck, FU#K READER and hardware.">
+<meta name="author" content="Saravana Balaji P">
+<meta name="theme-color" content="#110f0e">
+<link rel="canonical" href="https://sarogamedev.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sarogamedev.github.io/">
+<meta property="og:title" content="I'm Saro. I make things work.">
+<meta property="og:description" content="The things Saravana Balaji P has worked on.">
+<meta property="og:image" content="https://sarogamedev.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pixel letter S shaped like a game controller, built from small blocks">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="modulepreload" href="blocks.js">
+<script type="module" src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Saravana Balaji P",
+  "alternateName": ["Saro", "sarogamedev"],
+  "url": "https://sarogamedev.github.io/",
+  "image": "https://sarogamedev.github.io/assets/share.png",
+  "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+  "sameAs": [
+    "https://github.com/sarogamedev",
+    "https://www.linkedin.com/in/saravanabalajip/",
+    "https://saro47.itch.io/",
+    "https://www.instagram.com/saro___47/"
+  ]
+}
+</script>
 </head>
 <body>
-    <div class="bg-mesh">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
+<a class="skip" href="#agency">Skip to the work</a>
+<canvas id="blocks" aria-hidden="true"></canvas>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><span>Intro</span></a>
+  <a href="#agency"><span>No Soul Media</span></a>
+  <a href="#echoes"><span>Echoes of Solstice</span></a>
+  <a href="#games"><span>Games</span></a>
+  <a href="#software"><span>Software</span></a>
+  <a href="#circuits"><span>Circuits</span></a>
+  <a href="#hi"><span>Say hi</span></a>
+</nav>
+
+<main>
+  <section class="scene scene--hero night" id="top" data-shape="logo">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h1>I'm Saro. <br>I make <span>things work.</span></h1>
+      <p class="lead">Saravana Balaji P, from Pune, India. These are the things I've worked on.</p>
+      <p class="hint">Poke the blocks. Then scroll.</p>
     </div>
+  </section>
 
-    <!-- Navigation -->
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <h2 class="logo">saro</h2>
-            
-            <!-- Mobile Menu Toggle -->
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
+  <section class="scene scene--flip red" id="agency" data-shape="columns">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>No Soul Media</h2>
+      <p class="lead">The agency me and my friends run. We make ads, videos and social media for car dealerships in Tamil Nadu.</p>
+      <p class="links"><a href="https://nosoulmedia.in">nosoulmedia.in</a></p>
 
-            <div class="nav-links" id="navLinks">
-                <a href="#about" class="glass-btn nav-btn">About</a>
-                <a href="#skills" class="glass-btn nav-btn">Skills</a>
-                <a href="#projects" class="glass-btn nav-btn">Projects</a>
-                <a href="#journey" class="glass-btn nav-btn">Journey</a>
-            </div>
+      <article class="work">
+        <h3>The Portal</h3>
+        <p>We needed one place to run the work, so I built it. Work boards, client approvals, posting to Facebook and Instagram, ad reports and invoices all live in one app that the team uses every day.</p>
+        <p class="stack">React, Cloudflare Workers, Supabase</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="scene deep" id="echoes" data-shape="torch">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>Echoes of Solstice</h2>
+      <p class="lead">Your flashlight is your only weapon, and it is running out.</p>
+      <p class="needs-blocks"><button type="button" id="light">Turn the light off</button></p>
+      <p>This one is my own game: a top-down survival horror set in a buried city whose artificial sun has gone out. You wake up two hundred years late. Fifty thousand people lived here, and there are no bodies.</p>
+
+      <article class="work">
+        <h3>Light is something you spend</h3>
+        <p>One battery shows you the way, keeps you calm and holds off whatever is hunting you. Pushing a creature back costs a little. Killing it costs four times as much, so running is often the better deal.</p>
+      </article>
+      <article class="work">
+        <h3>What lives in the dark</h3>
+        <p>Skitterers come in packs and circle the edge of your beam. Clickers are blind and hunt by sound. And one thing follows the light itself, so the only way to lose it is to switch off and wait.</p>
+      </article>
+      <article class="work">
+        <h3>Nothing on the screen</h3>
+        <p>No health bar, no map, no radar. You read the battery from the beam, which fades from cold white to red as it dies.</p>
+      </article>
+      <p class="stack">Ten levels, more than one ending, made in Unity</p>
+    </div>
+  </section>
+
+  <section class="scene scene--flip night" id="games" data-shape="board">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>Games</h2>
+
+      <article class="work">
+        <h3>Bihari Cricket</h3>
+        <p>A cricket game for phones. I worked on the gameplay code, the animation transitions and the inverse kinematics.</p>
+      </article>
+
+      <article class="work">
+        <h3>Bihari Mayhem</h3>
+        <p>A tactical shooter. Two teams face off round by round, and good aim only gets you so far without a plan.</p>
+      </article>
+
+      <article class="work work--pic">
+        <img src="assets/blocklings.webp" width="350" height="350" alt="Blocklings Adventures: coloured blocks and balls on a puzzle grid" loading="lazy" decoding="async">
+        <div>
+          <h3>Blocklings Adventures</h3>
+          <p>A block puzzle for phones. I led the development. It has passed 5,000 downloads on Google Play.</p>
+          <p class="links"><a href="https://play.google.com/store/apps/details?id=com.rocketllamagames.blockpuzzle">Google Play</a></p>
         </div>
-    </nav>
+      </article>
 
-    <main class="container">
-        <!-- Hero Split Layout -->
-        <header id="hero" class="hero-grid section-hidden">
-            <div class="hero-left glass-panel">
-                <h1 class="name">SARAVANA BALAJI P</h1>
-                <h2 class="title text-accent">Unity Game Developer</h2>
-                <p class="subtitle">AI-Assisted Workflows & Complex Systems</p>
-                <a href="Saravana Balaji P Game Developer Resume.pdf" target="_blank" download class="glass-btn primary-btn">
-                    Download Resume
-                </a>
-            </div>
-            <div class="hero-right glass-panel status-panel">
-                <div class="status-content">
-                    <h3 class="text-accent">Current Status</h3>
-                    <div class="status-indicator">
-                        <span class="pulse-dot"></span>Parody Studios, Pune.
-                    </div>
-                    
-                    <div class="quick-stats">
-                        <div class="stat-item">
-                            <span class="stat-number text-accent">2+</span>
-                            <span class="stat-label">Years Professional Experience</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number text-accent">5+</span>
-                            <span class="stat-label">Years Freelance Experience</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number text-accent">2+</span>
-                            <span class="stat-label">Games Shipped</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
+      <article class="work work--pic">
+        <img src="assets/screw-master.webp" width="442" height="442" alt="Screw Master: glowing neon planks held together by gold screws" loading="lazy" decoding="async">
+        <div>
+          <h3>Screw Master: Neon Puzzle</h3>
+          <p>Unscrew the glowing planks in the right order and let them fall. I led the development and sorted out the physics. Also past 5,000 downloads.</p>
+          <p class="links"><a href="https://play.google.com/store/apps/details?id=com.rocketllamagames.nutsandbolts">Google Play</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
 
-        <!-- Bento Box About & Contact -->
-        <section id="about" class="bento-grid section-hidden">
-            <div class="bento-card profile-card glass-panel">
-                <h3>Profile</h3>
-                <p>
-                    Results-oriented Unity Game Developer with 2+ years of industry experience and 5+ years of
-                    freelance background. Proven track record in full-cycle mobile game development and C#
-                    programming.
-                </p>
-                <p>
-                    I leverage AI tools and advanced workflows to accelerate development and optimize
-                    creative processes.
-                </p>
-            </div>
-            <div class="bento-card contact-card glass-panel">
-                <h3>Contact</h3>
-                <p><span>📍</span> Tamil Nadu, India</p>
-                <p><span>📞</span> +91-9342205685</p>
-            </div>
-            <div class="bento-card social-card glass-panel">
-                <a href="https://www.linkedin.com/in/saravanabalajip/" target="_blank" rel="noopener noreferrer" class="social-icon">LinkedIn</a>
-            </div>
-            <div class="bento-card social-card glass-panel">
-                <a href="https://saro47.itch.io/" target="_blank" rel="noopener noreferrer" class="social-icon">Itch.io</a>
-            </div>
-            <div class="bento-card social-card glass-panel">
-                <a href="https://github.com/sarogamedev" target="_blank" rel="noopener noreferrer" class="social-icon">GitHub</a>
-            </div>
-        </section>
+  <section class="scene night" id="my-games" data-shape="maze">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>More games</h2>
+      <p class="lead">This maze was built when you opened the page. It uses recursive backtracking, the same algorithm as my game Maze Mania.</p>
+      <p class="needs-blocks"><button type="button" id="new-maze">Build another maze</button></p>
 
-        <!-- Skills Section -->
-        <section id="skills" class="skills-section section-hidden">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-bento">
-                <div class="skill-card glass-panel">
-                    <h3>Core Engines</h3>
-                    <div class="skill-meters">
-                        <div class="skill-meter">
-                            <span class="meter-label">Unity 3D/2D</span>
-                            <div class="meter-track">
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment filled"></div>
-                            </div>
-                        </div>
-                        <div class="skill-meter">
-                            <span class="meter-label">Unreal</span>
-                            <div class="meter-track">
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment filled"></div>
-                                <div class="meter-segment"></div>
-                                <div class="meter-segment"></div>
-                                <div class="meter-segment"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-card glass-panel">
-                    <h3>Languages & AI Tools</h3>
-                    <div class="glass-pill-cloud">
-                        <span class="glass-pill text-accent">C#</span>
-                        <span class="glass-pill">Blueprints</span>
-                        <span class="glass-pill">GitHub</span>
-                        <span class="glass-pill">VS Code</span>
-                        <span class="glass-pill">Rider</span>
-                        <span class="glass-pill text-accent">Antigravity</span>
-                    </div>
-                </div>
+      <ul class="covers">
+        <li><a href="https://saro47.itch.io/maze-mania"><img src="assets/maze-mania.webp" width="278" height="220" alt="" loading="lazy" decoding="async"><strong>Maze Mania</strong> Find your way out of a 3D maze</a></li>
+        <li><a href="https://saro47.itch.io/spider-sensei"><img src="assets/spider-sensei.webp" width="315" height="250" alt="" loading="lazy" decoding="async"><strong>Spider Sensei</strong> Interactive fiction about a lone spider</a></li>
+        <li><a href="https://saro47.itch.io/in-a-dream"><img src="assets/in-a-dream.webp" width="315" height="250" alt="" loading="lazy" decoding="async"><strong>In a Dream</strong> A small RPG from a GameDev.tv jam</a></li>
+        <li><a href="https://saro47.itch.io/after"><img src="assets/after-3d.webp" width="277" height="220" alt="" loading="lazy" decoding="async"><strong>After 3D</strong> Made in 10 days for a jam</a></li>
+      </ul>
+    </div>
+  </section>
 
-                <div class="skill-card glass-panel">
-                    <h3>Core Competencies</h3>
-                    <div class="glass-pill-cloud">
-                        <span class="glass-pill">Level Design</span>
-                        <span class="glass-pill text-accent">Editor Tools</span>
-                        <span class="glass-pill">Gameplay</span>
-                        <span class="glass-pill">Prototyping</span>
-                        <span class="glass-pill">AI-Powered Workflows</span>
-                    </div>
-                </div>
+  <section class="scene scene--flip day" id="software" data-shape="mesh">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>Software</h2>
+      <p class="lead">Tools and apps I've built. The code is on GitHub.</p>
 
-                <div class="skill-card glass-panel">
-                    <h3>Mobile</h3>
-                    <div class="glass-pill-cloud">
-                        <span class="glass-pill text-accent">AdMob</span>
-                        <span class="glass-pill">IronSource</span>
-                        <span class="glass-pill">Play Console</span>
-                        <span class="glass-pill">Play Game Services</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <article class="work">
+        <h3>CyberDeck</h3>
+        <p>Wikipedia, maps, a local AI and chat that all keep working without the internet. Devices near each other connect on their own and share what they have. It's open source, with more than 140 stars on GitHub.</p>
+        <p class="links"><a href="https://cyberdeck.co.in">cyberdeck.co.in</a> <a href="https://github.com/sarogamedev/CyberDeck">CyberDeck on GitHub</a></p>
+      </article>
 
-        <!-- Projects Gallery Section -->
-        <section id="projects" class="projects-section section-hidden">
-            <h2 class="section-title">Projects Gallery</h2>
-            <div class="projects-masonry">
-                <!-- Project 1 -->
-                <div class="project-card glass-panel">
-                    <div class="project-image-container">
-                        <img src="assets/Blocklings.png" alt="Blocklings Adventure - Mobile Game Gameplay" class="project-image" loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-content">
-                        <h3>Blocklings Adventure</h3>
-                        <span class="glass-pill small-pill">Mobile</span>
-                        <p>Lead developer for this mobile title. Complex UI workflows and mechanics.</p>
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.rocketllamagames.blockpuzzle" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">Play Store</a>
-                            <a href="https://apps.apple.com/us/app/blocklings-adventures/id6476390589" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">App Store</a>
-                        </div>
-                    </div>
-                </div>
+      <article class="work">
+        <h3>More Claude</h3>
+        <p>Runs several Claude Desktop accounts side by side on one Mac, each with its own Dock icon and login. An unofficial tool, also open source.</p>
+        <p class="links"><a href="https://github.com/sarogamedev/MoreClaude">More Claude on GitHub</a></p>
+      </article>
+    </div>
+  </section>
 
-                <!-- Project 2 -->
-                <div class="project-card glass-panel">
-                    <div class="project-image-container">
-                        <img src="assets/neon_planks.jpg" alt="Neon Planks and Screw Puzzle - Physics-based Gameplay" class="project-image" loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-content">
-                        <h3>Neon Planks & Screws</h3>
-                        <span class="glass-pill small-pill">Mobile</span>
-                        <p>Lead developer for this mobile title. Solved complicated rigid-body physics problems.</p>
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.rocketllamagames.nutsandbolts" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">Play Store</a>
-                            <a href="https://apps.apple.com/us/app/neon-screw-puzzle/id6670743881" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">App Store</a>
-                        </div>
-                    </div>
-                </div>
+  <section class="scene day" id="reader" data-shape="page">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>FU#K READER</h2>
+      <p class="lead">A comic reader for Android and Mac, with pages that curl like paper.</p>
+      <p>I made it for my friends and me. Point it at a folder of comics and it sorts them into titles, then remembers the page you stopped on in every issue. No ads and no accounts.</p>
+      <p class="links"><a href="fuk-reader/">About the app</a> <a href="https://github.com/sarogamedev/fuk-reader">FU#K READER on GitHub</a></p>
+    </div>
+  </section>
 
-                <!-- Project 3 -->
-                <div class="project-card glass-panel">
-                    <div class="project-image-container">
-                        <img src="assets/maze_mania.png" alt="Maze Mania - 3D Algorithm-based Maze" class="project-image" loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-content">
-                        <h3>Maze Mania</h3>
-                        <span class="glass-pill small-pill">Android</span>
-                        <p>A 3D maze game using recursive backtracking algorithm.</p>
-                        <div class="project-links">
-                            <a href="https://saro47.itch.io/maze-mania" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">Android</a>
-                            <a href="https://github.com/sarogamedev/Maze-Game" target="_blank" rel="noopener noreferrer" class="glass-btn small-btn">Github</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <section class="scene scene--flip yellow" id="circuits" data-shape="chip">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>Circuits</h2>
+      <p class="lead">My degree is in electrical and electronics engineering, and I still use it.</p>
 
-        <!-- Journey Section -->
-        <section id="journey" class="journey-section section-hidden">
-            <h2 class="section-title">The Journey</h2>
-            <div class="journey-timeline">
+      <article class="work">
+        <h3>On the bench</h3>
+        <p>ESP32-S3 boards, circuit boards drawn in KiCad, and a buck converter I designed myself.</p>
+      </article>
+      <article class="work">
+        <h3>What I want to build</h3>
+        <p>A real CyberDeck: a handheld computer that runs my own software and needs no internet.</p>
+      </article>
+    </div>
+  </section>
 
-                <div class="journey-item glass-panel">
-                    <div class="journey-dot"></div>
-                    <div class="journey-content">
-                        <span class="journey-date">May 2026 – Present</span>
-                        <h3>Parody Studios</h3>
-                        <h4 class="text-accent">Unity Developer</h4>
-                        <ul class="journey-details">
-                            <li>Driving the <strong>technical development</strong> and <strong>gameplay programming</strong> for the studio's primary mobile sports title, <em>Bihari Cricket</em>.</li>
-                            <li>Responsible for architecting <strong>scalable game loops</strong>, animations transitions and <strong>Inverse Kinematics (IK)</strong>.</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="journey-item glass-panel">
-                    <div class="journey-dot"></div>
-                    <div class="journey-content">
-                        <span class="journey-date">July 2023 – Dec 2025</span>
-                        <h3>Rocket Llama Games</h3>
-                        <h4 class="text-accent">Game Developer</h4>
-                        <ul class="journey-details">
-                            <li><strong>Lead Developer</strong> for mobile titles: <em>Blocklings Adventure</em> and <em>Neon Planks and Screw Puzzle</em> along with a 3D game (in-development) with mechanics similar to a rogue-like shooter.</li>
-                            <li>Engineered <strong>custom Unity editor tools</strong> to accelerate level design workflows.</li>
-                            <li>Integrated AdMob and IronSource SDKs for monetization and <strong>Google Play Services</strong>.</li>
-                            <li>Managed full CI/CD pipeline including version control (GitHub) and <strong>Play Store releases</strong>.</li>
-                            <li>Created <strong>complex UI workflow</strong> along with tweening.</li>
-                            <li>Solved critical <strong>physics based rigidbody problems</strong> during development.</li>
-                            <li>Created and integrated player, enemies, weapons, gameplay using <strong>complex programming patterns</strong> and <strong>procedural generation</strong>.</li>
-                        </ul>
-                    </div>
-                </div>
+  <section class="scene night" id="hi" data-shape="hi">
+    <div class="stage"><div class="stage-view"></div></div>
+    <div class="text">
+      <h2>Say hi</h2>
+      <ul class="contact">
+        <li><a href="https://www.instagram.com/saro___47/">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/saravanabalajip/">LinkedIn</a></li>
+        <li><a href="https://github.com/sarogamedev">GitHub</a></li>
+        <li><a href="https://saro47.itch.io/">itch.io</a></li>
+      </ul>
 
-                <div class="journey-item glass-panel">
-                    <div class="journey-dot"></div>
-                    <div class="journey-content">
-                        <span class="journey-date">Ongoing</span>
-                        <h3>Freelance & Independent Projects</h3>
-                        <ul class="journey-details">
-                            <li>Developed and published multiple independent titles on <em>Itch.io</em>.</li>
-                            <li>Participated in <strong>Game Jams</strong>, rapidly prototyping mechanics under tight deadlines.</li>
-                            <li>Created modular code systems in C# for reuse across multiple projects.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="journey-item glass-panel">
-                    <div class="journey-dot"></div>
-                    <div class="journey-content">
-                        <span class="journey-date">Graduated: June 2024</span>
-                        <h3>B.E. Electrical and Electronics Engineering</h3>
-                        <h4 class="text-accent">PSNA College of Engineering and Technology</h4>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-    </main>
-
-    <footer class="glass-nav footer">
+      <footer>
         <p>© 2026 Saravana Balaji P</p>
-    </footer>
-
-    <script src="script.js"></script>
+        <p><a href="privacy/">App privacy policies</a></p>
+      </footer>
+    </div>
+  </section>
+</main>
 </body>
 </html>
