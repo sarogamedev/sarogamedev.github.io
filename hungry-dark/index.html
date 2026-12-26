@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Hungry Dark</title>
+<meta property="og:title" content="Hungry Dark">
+<meta property="og:description" content="A horror game about light, and what lives without it.">
+<meta property="og:image" content="https://hungry-dark-game.web.app/icon-192.png">
+<meta name="theme-color" content="#0b0c0e">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; background: #0b0c0e; color: #ece8de; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { padding: 24px; max-width: 34ch; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  p { margin: 0; color: #c9c5bb; }
+</style>
+</head>
+<body>
+<main><h1>Hungry Dark</h1><p id="say">Taking you to the game…</p><noscript><p>Switch on JavaScript to go on.</p></noscript></main>
+<script>
+  // /hungry-dark/?abc2345 or ?abc2345/x7k2m goes to the same link on the game's server, which counts it. Anything else goes nowhere.
+  // What an app adds after it (&fbclid=…) is left out.
+  var asked = location.search.slice(1).replace(/%2F/gi, "/");
+  var code = /^([2-9a-z]{7}(?:\/[2-9a-z]{5})?)\/?(?:[=&]|$)/i.exec(asked);
+  if (code) location.replace("https://hungry-dark-game.web.app/get/" + code[1].toLowerCase());
+  else document.getElementById("say").textContent = "This link isn't whole. Check that all of it was copied, or ask whoever sent it for a new one.";
+</script>
+</body>
+</html>
